@@ -1,0 +1,8 @@
+*.mp3
+*.wav
+*.pdf
+*.o
+*.dSYM
+.DS_Store
+main
+audio_io
